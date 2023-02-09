@@ -1,6 +1,6 @@
 SkyBase is Apache2.0 licensed and is a culmination of efforts in the community to build the best dapp database.
 
-##Skybase 1.0
+## Skybase v1.0
 This version is adopting important developments in the golang database space under one project that can work for a wide range of web applications.  
 
 1. Merge [go-kubo](https://github.com/ipfs/kubo) into SkyBase to load data from IPFS
@@ -12,7 +12,7 @@ This version is adopting important developments in the golang database space und
 
 After completing the above features - the nostr project could run on SkyBase without needing to use the nostr message passing p2p or a postgresql and web application layer.  It would make nostr more scaleable and efficient.
 
-##SkyBase 2.0: 
+## SkyBase v2.0
 The move to 2.0 allows for traditional web and mobile apps that support MySQL to use SkyBase as a drop-in replacement:
 
 7. Merge git revisioning and MySQL support from [Dolt](https://github.com/dolthub/dolt)
@@ -24,8 +24,11 @@ After version 2.0 - major applications stacks such as LAMP and Django apps can s
 The dream is that instead of an API driving world - it is a data access driven system.  Applications subscribe to data collections and try to fulfill as many queries locally before querying other nodes in the network. The savings are two fold, a query answered locally is very fast and is also free for the service provider.
 
 
-## SkyBase 3.0 and beyond
+## SkyBase v3.0 
 Allowing for traditional Web2.0 scaling strategies to work seamlessly with SkyBase:
 
 10. Consider a sharing scheme - perhaps [Peerbit](https://github.com/dao-xyz/peerbit)
 11. Integration with (Riak)[https://riak.com/index.html] use of [Bitcask CRDTs](https://docs.riak.com/riak/kv/2.2.3/setup/planning/backend/bitcask/index.html)
+
+## and beyond
+Maximize compatibility with existing applications and increase efficiency so it is easier to adopt SkyBase.
