@@ -1,4 +1,4 @@
-SkyBase roadmap to 1.0 needs to borrow key features from other golang projects:
+SkyBase is Apache2.0 licensed. For the first two version releases, we are adopting important developments in the golang database space under one project that can work for a wide range of web applications.  
 
 1. Merge [go-kubo](https://github.com/ipfs/kubo) into SkyBase to load data from IPFS
 2. Merge replication code [go-orbitdb](https://github.com/berty/go-orbit-db) into SkyBase to have feature parity.
