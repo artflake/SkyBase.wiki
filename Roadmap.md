@@ -1,6 +1,6 @@
 SkyBase is Apache2.0 licensed and is a culmination of efforts in the community to build the best dapp database.
 
-## Skybase v1.0
+## SkyBase v1.0
 This version is adopting important developments in the golang database space under one project that can work for a wide range of web applications.  
 
 1. Merge [go-kubo](https://github.com/ipfs/kubo) into SkyBase to load data from IPFS
@@ -30,5 +30,5 @@ Allowing for traditional Web2.0 scaling strategies to work seamlessly with SkyBa
 10. Consider a sharing scheme - perhaps [Peerbit](https://github.com/dao-xyz/peerbit)
 11. Integration with (Riak)[https://riak.com/index.html] use of [Bitcask CRDTs](https://docs.riak.com/riak/kv/2.2.3/setup/planning/backend/bitcask/index.html)
 
-## and beyond
+## ... and beyond
 Maximize compatibility with existing applications and increase efficiency so it is easier to adopt SkyBase.
