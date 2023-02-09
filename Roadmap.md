@@ -17,3 +17,5 @@ The move to 2.0 allows for traditional web and mobile apps that support MySQL to
 9. Support for Android [AIDL](https://developer.android.com/guide/components/aidl)
 
 
+After version 2.0 LAMP and Django apps can start using SkyBase. This is an important milestone, as it allows a rich application to have a traditional 2.0 API interface which integrates seemlinessly with a near-chain CRDT replicated datasets.  This allows for signed user-generated content to be managed by dapp clients - as well as build traditional web applications that are expecting SQL and ACID compliance.  
+
