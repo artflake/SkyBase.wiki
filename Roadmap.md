@@ -3,9 +3,9 @@ SkyBase is Apache2.0 licensed. For the first two version releases, we are adopti
 1. Merge [go-kubo](https://github.com/ipfs/kubo) into SkyBase to load data from IPFS
 2. Merge replication code [go-orbitdb](https://github.com/berty/go-orbit-db) into SkyBase to have feature parity.
 3. Merge authentication code from [IceFireDB](https://github.com/IceFireDB/IceFireDB) to allow for web3 auth.
-4. Merge the Orbit UI from the [OrbitDB Control Center](https://github.com/orbitdb/orbit-db-control-center).
+4. Merge the Orbit UI from the [OrbitDB Control Center](https://github.com/orbitdb/orbit-db-control-center) with the existing admin panel.
 5. Allow for searchable datasets [Peerbit](https://github.com/dao-xyz/peerbit)
-6. Allow for sharding [Peerbit](https://github.com/dao-xyz/peerbit
+6. Allow for sharding [Peerbit](https://github.com/dao-xyz/peerbit)
 7. Expand authentication system to allow for encrypted datasets to be replicated ([Berty](https://berty.tech/docs/protocol/)/Peerbit).
 
 After completing the above features - the nostr project could run on SkyBase without needing to use the nostr message passing p2p or a postgresql and web application layer.  It would make nostr more scaleable and efficient.
