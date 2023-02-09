@@ -4,9 +4,16 @@ SkyBase roadmap to 1.0 needs to borrow key features from other golang projects:
 2. Merge replication code [go-orbitdb](https://github.com/berty/go-orbit-db) into SkyBase to have feature parity.
 3. Merge authentication code from [IceFireDB](https://github.com/IceFireDB/IceFireDB) to allow for web3 auth.
 4. Expand authentication system to allow for encrypted datasets to be replicated ([Berty](https://berty.tech/docs/protocol/)/Peerbit).
-5. Allow for searchable datasets
-6. Allow for sharding.
+5. Allow for searchable datasets [Peerbit](https://github.com/dao-xyz/peerbit)
+6. Allow for sharding [Peerbit](https://github.com/dao-xyz/peerbit)
 
-After compelling these 6 features, the nostr project could run on SkyBase without needing to use the nostr message passing p2p or a postgresql and web application layer.  It would make nostr more scaleable and efficient.
+After completing the above features - the nostr project could run on SkyBase without needing to use the nostr message passing p2p or a postgresql and web application layer.  It would make nostr more scaleable and efficient.
+
+SkyBase 2.0: 
+The move to 2.0 allows for traditional web and mobile apps that support MySQL to use SkyBase as a drop-in replacement:
+
+7. Merge git revisioning and MySQL from [Dolt](https://github.com/dolthub/dolt)
+8. Support for iOS [XPC](https://developer.apple.com/library/mac/documentation/macosx/conceptual/bpsystemstartup/chapters/CreatingXPCServices.html)
+9. Support for Android [AIDL](https://developer.android.com/guide/components/aidl)
 
 
