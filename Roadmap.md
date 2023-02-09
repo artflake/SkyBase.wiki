@@ -27,5 +27,5 @@ The dream is that instead of an API driving world - it is a data access driven s
 ## SkyBase 3.0 and beyond
 Allowing for traditional Web2.0 scaling strategies to work seamlessly with SkyBase:
 
-10. Consider a sharing scheme [Peerbit](https://github.com/dao-xyz/peerbit)
-11. Integration with [Riak][https://riak.com/index.html] and [Bitcask CRDTs](https://docs.riak.com/riak/kv/2.2.3/setup/planning/backend/bitcask/index.html)
+10. Consider a sharing scheme - perhaps [Peerbit](https://github.com/dao-xyz/peerbit)
+11. Integration with (Riak)[https://riak.com/index.html] use of [Bitcask CRDTs](https://docs.riak.com/riak/kv/2.2.3/setup/planning/backend/bitcask/index.html)
