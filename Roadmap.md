@@ -2,7 +2,7 @@ SkyBase is Apache2.0 licensed. For the first two version releases, we are adopti
 
 1. Merge [go-kubo](https://github.com/ipfs/kubo) into SkyBase to load data from IPFS
 2. Merge replication code [go-orbitdb](https://github.com/berty/go-orbit-db) into SkyBase to have feature parity.
-3. Merge authentication code from [IceFireDB](https://github.com/IceFireDB/IceFireDB) to allow for web3 auth.
+3. Merge web3 authentication code from [IceFireDB](https://github.com/IceFireDB/IceFireDB) to allow for web3 auth.
 4. Merge the Orbit UI from the [OrbitDB Control Center](https://github.com/orbitdb/orbit-db-control-center) with the existing admin panel.
 5. Allow for searchable datasets [Peerbit](https://github.com/dao-xyz/peerbit)
 6. Allow for sharding [Peerbit](https://github.com/dao-xyz/peerbit)
@@ -13,10 +13,12 @@ After completing the above features - the nostr project could run on SkyBase wit
 SkyBase 2.0: 
 The move to 2.0 allows for traditional web and mobile apps that support MySQL to use SkyBase as a drop-in replacement:
 
-8. Merge git revisioning and MySQL from [Dolt](https://github.com/dolthub/dolt)
-9. Support for iOS [XPC](https://developer.apple.com/library/mac/documentation/macosx/conceptual/bpsystemstartup/chapters/CreatingXPCServices.html)
-10. Support for Android [AIDL](https://developer.android.com/guide/components/aidl)
+8. Merge git revisioning and MySQL support from [Dolt](https://github.com/dolthub/dolt)
+9. Create an iOS embedded library
+10. Create an Android embedded library
 
+After version 2.0 - major applications stacks such as LAMP and Django apps can start using SkyBase without having to install any additional software. This is an important milestone, as it allows a rich application to have a traditional 2.0 API interface which seemlinessly integrates SkyBase data collections.  This allows for signed user-generated content to be managed by dapp clients - as well as build traditional web applications that are expecting SQL and ACID compliance.  
 
-After version 2.0 LAMP and Django apps can start using SkyBase. This is an important milestone, as it allows a rich application to have a traditional 2.0 API interface which integrates seemlinessly with a near-chain CRDT replicated datasets.  This allows for signed user-generated content to be managed by dapp clients - as well as build traditional web applications that are expecting SQL and ACID compliance.  
+The dream is that instead of an API driving world - it is a data access driven system.  Applications subscribe to data collections and try to fulfill as many queries locally before querying other nodes in the network. The savings are two fold, a query answered locally is very fast and is also free for the service provider.
+
 
