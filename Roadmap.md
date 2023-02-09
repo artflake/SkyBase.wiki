@@ -7,7 +7,7 @@ This version is adopting important developments in the golang database space und
 2. Merge replication code [go-orbitdb](https://github.com/berty/go-orbit-db) into SkyBase to have feature parity.
 3. Merge web3 authentication code from [IceFireDB](https://github.com/IceFireDB/IceFireDB) to allow for web3 auth.
 4. Merge the Orbit UI from the [OrbitDB Control Center](https://github.com/orbitdb/orbit-db-control-center) with the existing admin panel.
-5. Adopt searchable datasets from [Peerbit](https://github.com/dao-xyz/peerbit)
+5. Adopt searchable datasets from [Zinc](https://github.com/zinclabs/zinc) text search for documents with [buldge](https://github.com/blugelabs/bluge) datatypes.
 6. Expand authentication system to allow for encrypted datasets to be replicated ([Berty](https://berty.tech/docs/protocol/)/Peerbit).
 
 After completing the above features - the nostr project could run on SkyBase without needing to use the nostr message passing p2p or a postgresql and web application layer.  It would make nostr more scaleable and efficient.
