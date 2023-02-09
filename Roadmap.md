@@ -1,24 +1,31 @@
-SkyBase is Apache2.0 licensed. For the first two version releases, we are adopting important developments in the golang database space under one project that can work for a wide range of web applications.  
+SkyBase is Apache2.0 licensed and is a culmination of efforts in the community to build the best dapp database.
+
+##Skybase 1.0
+This version is adopting important developments in the golang database space under one project that can work for a wide range of web applications.  
 
 1. Merge [go-kubo](https://github.com/ipfs/kubo) into SkyBase to load data from IPFS
 2. Merge replication code [go-orbitdb](https://github.com/berty/go-orbit-db) into SkyBase to have feature parity.
 3. Merge web3 authentication code from [IceFireDB](https://github.com/IceFireDB/IceFireDB) to allow for web3 auth.
 4. Merge the Orbit UI from the [OrbitDB Control Center](https://github.com/orbitdb/orbit-db-control-center) with the existing admin panel.
-5. Allow for searchable datasets [Peerbit](https://github.com/dao-xyz/peerbit)
-6. Allow for sharding [Peerbit](https://github.com/dao-xyz/peerbit)
-7. Expand authentication system to allow for encrypted datasets to be replicated ([Berty](https://berty.tech/docs/protocol/)/Peerbit).
+5. Adopt searchable datasets from [Peerbit](https://github.com/dao-xyz/peerbit)
+6. Expand authentication system to allow for encrypted datasets to be replicated ([Berty](https://berty.tech/docs/protocol/)/Peerbit).
 
 After completing the above features - the nostr project could run on SkyBase without needing to use the nostr message passing p2p or a postgresql and web application layer.  It would make nostr more scaleable and efficient.
 
-SkyBase 2.0: 
+##SkyBase 2.0: 
 The move to 2.0 allows for traditional web and mobile apps that support MySQL to use SkyBase as a drop-in replacement:
 
-8. Merge git revisioning and MySQL support from [Dolt](https://github.com/dolthub/dolt)
-9. Create an iOS embedded library
-10. Create an Android embedded library
+7. Merge git revisioning and MySQL support from [Dolt](https://github.com/dolthub/dolt)
+8. Create an iOS embedded library
+9. Create an Android embedded library
 
 After version 2.0 - major applications stacks such as LAMP and Django apps can start using SkyBase without having to install any additional software. This is an important milestone, as it allows a rich application to have a traditional 2.0 API interface which seemlinessly integrates SkyBase data collections.  This allows for signed user-generated content to be managed by dapp clients - as well as build traditional web applications that are expecting SQL and ACID compliance.  
 
 The dream is that instead of an API driving world - it is a data access driven system.  Applications subscribe to data collections and try to fulfill as many queries locally before querying other nodes in the network. The savings are two fold, a query answered locally is very fast and is also free for the service provider.
 
 
+## SkyBase 3.0 and beyond
+Allowing for traditional Web2.0 scaling strategies to work seamlessly with SkyBase:
+
+10. Consider a sharing scheme [Peerbit](https://github.com/dao-xyz/peerbit)
+11. Integration with [Riak][https://riak.com/index.html] and [Bitcask CRDTs](https://docs.riak.com/riak/kv/2.2.3/setup/planning/backend/bitcask/index.html)
