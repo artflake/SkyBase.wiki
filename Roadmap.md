@@ -29,7 +29,7 @@ Allowing for traditional Web2.0 scaling strategies to work seamlessly with SkyBa
 
 10. Use [libp2p mplex](https://docs.libp2p.io/concepts/multiplex/mplex/) in data replication.
 11. Consider a sharing scheme - perhaps [Peerbit](https://github.com/dao-xyz/peerbit)
-12. Consider integration with (Riak)[https://riak.com/index.html] use of [Bitcask CRDTs](https://docs.riak.com/riak/kv/2.2.3/setup/planning/backend/bitcask/index.html) for data-center scaling.
+12. Consider integration with [Riak](https://riak.com/index.html)'s use of [Bitcask CRDTs](https://docs.riak.com/riak/kv/2.2.3/setup/planning/backend/bitcask/index.html) for data-center scaling.
 13. DAO voting on application data (IPNS+CID), and database schema. 
 
 ## ... and beyond
